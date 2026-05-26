@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            THRIFT.
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="katalog.html">Katalog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<section class="cart">
+    <div class="container">
+        <button onclick="history.back()" class="back-btn">
+            ← Back
+        </button>
+
+        <h1 class="section-title">Your Cart</h1>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-bottom">
+            <h2 id="totalPrice"></h2>
+
+            <button onclick="checkoutWA()" class="btn">
+                Checkout Now
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>THRIFT.</h4>
+                <p style="color: var(--muted); line-height: 1.6;">All vibe fashion curated for real style lovers. Rare finds. Authentic pieces. Your fashion starts here.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="katalog.html">Shop</a></li>
+                    <li><a href="contact.html">Connect</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#" target="_blank">Instagram</a></li>
+                    <li><a href="#" target="_blank">WhatsApp</a></li>
+                    <li><a href="#" target="_blank">TikTok</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 THRIFT. | We Got What U Need | Made with 💕</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+
+</body>
+</html>
